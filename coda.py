@@ -1,0 +1,1 @@
+#For Nathan - I'm planning on adding the ability to play against AI but bc the ai would probably be the only acctually interesting bit of code, I'm gonna put it in a sperate file
