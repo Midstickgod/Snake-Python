@@ -12,7 +12,7 @@ pygame.init()
 
 #By looking at the code you get the privilage of playing death mode
 
-mode = "deathMode" #normalMode, deathMode, speedMode
+mode = "normalMode" #normalMode, deathMode, speedMode
 
 settings = {
     "mode": modes.modes[mode]["mode"],
